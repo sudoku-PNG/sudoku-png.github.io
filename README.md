@@ -1,1 +1,1 @@
-# Sudoku-png.github.io
+# sudoku-png.github.io
